@@ -1,0 +1,23 @@
+@baseUrl = http://localhost:3333
+
+# @name Create Account
+# @description This request creates a new user account in the system.
+POST {{baseUrl}}/accounts
+Content-Type: application/json
+
+{
+  "name": "Alice",
+  "email": "alice@example.com",
+  "password": "securepassword"
+}
+
+###
+
+# @name Authenticate User
+POST {{baseUrl}}/sessions
+Content-Type: application/json
+
+{
+  "email": "alice@example.com",
+  "password": "securepassword"
+}
